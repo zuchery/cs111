@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Zachary's Lab 19</title>
+        <link rel="icon" href="fileicon.png" type="image/png">
+    </head>
+    <body style="background-color: darkcyan">
+
+        <div style="font-size: 20px">
+        <p>This web page completes everything that is needed. </p>
+        <p>What does that entail, you may ask? Here is an unordered list:</p>
+        <ul>
+            <li>A paragraph tag</li>
+            <li>A link with an href attribute</li>
+            <li>An image with a src and alt attribute</li>
+            <li>A table with a header row, at least one data row, and at least one column. The table must use the &lttr&gt, &lttd&gt, & &ltth&gt tags properly</li>
+            <li>An unordered list with at least one list item (aka, this!)</li>
+        </ul>
+        <p>Additionally, click <a href="https://cs111.byu.edu/Labs/lab19/">this link</a> to see the full specifications.</p>
+        <p>This has been a lot of words. Here are some animals instead for a bit.</p>
+        <img src="cougar.png" alt="A cougar" width="30%" height="30%">
+        <img src="cat_with_glasses.jpg" alt="A cat (with glasses)" width="15%" height="15%">
+        <img src="shiba_inu.jpg" alt="A Shiba Inu" width="13.3%" height="13.3%">
+        <p>Alright, back to words... for the most part.</p>
+        <p>Finally, here is a table comparing apples and oranges. <img src="cat_with_glasses.jpg" alt="A tiny image of a cat (with glasses)" width="1.5%" height="1.5%"></p>
+        <table>
+            <!--"&nbsp;" are used for better spacing for the table-->
+            <tr>
+                <th></th>
+                <th>Apples&nbsp;&nbsp;&nbsp;</th>
+                <th>Oranges</th>
+            </tr>
+
+            <tr>
+                <td>Type of object</td>
+                <td>Fruit</td>
+                <td>Fruit</td>
+            </tr>
+
+            <tr>
+                <td>Color</td>
+                <td style="color:red">Red</td>
+                <td style="color:orange">Orange</td>
+            </tr>
+
+            <tr>
+                <td>Number of varieties&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                <td>&gt7,500</td>
+                <td>&gt600</td>
+            </tr>
+        </table>
+        <p></p><p></p><p></p><p></p><p></p>
+        <p>Additionally, please prove that you are not a robot.</p>
+        <iframe src="https://embed.neal.fun/not-a-robot/16" width="400" height="350"></iframe>
+        <script>
+            window.addEventListener("message", (event) => {
+  if (event.data.type === "captcha-completed") {
+    alert("CAPTCHA completed!");
+  }
+});
+        </script>
+        </div>
+    </body>
+</html>
+
+<!--
+A paragraph tag
+A link with an href attribute
+An image with a src and alt attribute (you can use the images given in lab19.zip)
+A table with a header row, at least one data row, and at least one column. The table must use the <tr>, <td>, & <th> tags properly
+An unordered list with at least one list item
+-->
